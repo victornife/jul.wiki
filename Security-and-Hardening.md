@@ -31,6 +31,17 @@ Release verification, checksums, SBOMs, and provenance are documented in the [re
 
 Security behavior differs across TLS, authentication, mTLS, caching, WAF, plugins, discovery, gRPC, and the admin plane. Follow the threat-note index in [SECURITY.md](https://github.com/victornife/jul/blob/main/SECURITY.md#per-feature-threat-notes) before enabling a security-sensitive capability.
 
+## WAF operations
+
+The current [WAF guide](https://github.com/victornife/jul/blob/main/docs/waf.md)
+explains global and per-location policy, including explicitly disabling
+inspection for a route when needed. It also covers policy evaluation and asset
+verification, reviewable tuning exceptions, bounded outcome investigation, and
+serving-policy visibility. Use the [security posture guide](https://github.com/victornife/jul/blob/main/docs/security-posture.md)
+for the wider gateway review and its [external monitoring signals](https://github.com/victornife/jul/blob/main/docs/security-posture.md#current-findings-for-external-monitoring).
+Check the [feature status matrix](https://github.com/victornife/jul/blob/main/docs/status.md)
+for the release maturity of newer operational capabilities.
+
 ## Vulnerability reporting
 
 Do not report vulnerabilities in a public issue. Use the repository Security tab and its private vulnerability-reporting flow. Include the affected version or commit, build profile/tags, a minimal reproducer, and observed impact.
@@ -39,6 +50,7 @@ Do not report vulnerabilities in a public issue. Use the repository Security tab
 
 - [Security policy and trust model](https://github.com/victornife/jul/blob/main/SECURITY.md)
 - [Security posture checklist](https://github.com/victornife/jul/blob/main/docs/security-posture.md)
+- [WAF guide](https://github.com/victornife/jul/blob/main/docs/waf.md)
 - [Authentication](https://github.com/victornife/jul/blob/main/docs/auth.md)
 - [TLS and ACME](https://github.com/victornife/jul/blob/main/docs/tls-acme.md)
 - [Mutual TLS](https://github.com/victornife/jul/blob/main/docs/mtls.md)

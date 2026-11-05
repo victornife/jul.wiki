@@ -25,7 +25,7 @@ A configuration that activates a capability missing from the binary is rejected 
 
 Optional features use Go build tags. Examples include console, ACME, gRPC, HTTP/3, OpenTelemetry, WAF, WASM plugins, L4 streams, alternate compression codecs, and external discovery providers.
 
-Do not maintain a copied tag matrix in automation or this wiki. Use the current [build-tags quick reference](https://github.com/victornife/jul/blob/main/docs/index.md#build-tags-quick-reference) and the release artifacts as the authority.
+Do not maintain a copied tag matrix in automation or this wiki. Use the current [build-tags reference](https://github.com/victornife/jul/blob/main/docs/index.md#build-tags) and the release artifacts as the authority.
 
 ## Choosing a profile
 
@@ -42,4 +42,10 @@ The first identifies the build; the second verifies that the selected binary can
 
 ## Deep dives
 
-The [documentation index](https://github.com/victornife/jul/blob/main/docs/index.md#feature-deep-dives) links to focused guides for authentication, cache, Console, gRPC, health, mTLS, plugins, secrets, discovery, stream proxying, TLS/ACME, WAF, and other subsystems.
+Use the [feature guides index](https://github.com/victornife/jul/blob/main/docs/index.md#feature-guides)
+for the current capability list and maturity links. For the two recently
+expanded operational areas, go directly to the [response-cache guide](https://github.com/victornife/jul/blob/main/docs/cache.md)
+for cache behavior and invalidation, and the [WAF guide](https://github.com/victornife/jul/blob/main/docs/waf.md)
+for global and per-location policy, route-level disable, evaluation, tuning,
+and operational visibility. Check the [feature status matrix](https://github.com/victornife/jul/blob/main/docs/status.md)
+before assuming a capability is in a published release.

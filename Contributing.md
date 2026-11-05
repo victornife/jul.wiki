@@ -2,6 +2,9 @@
 
 Jul.IA welcomes focused code, test, documentation, and operational improvements.
 
+Community participation is governed by the
+[Code of Conduct](https://github.com/victornife/jul/blob/main/CODE_OF_CONDUCT.md).
+
 ## Local workflow
 
 1. Fork and clone the repository.
@@ -67,3 +70,4 @@ git commit -s
 - [Release process](https://github.com/victornife/jul/blob/main/docs/release.md)
 - [Changelog](https://github.com/victornife/jul/blob/main/CHANGELOG.md)
 - [Security policy](https://github.com/victornife/jul/blob/main/SECURITY.md)
+- [Code of Conduct](https://github.com/victornife/jul/blob/main/CODE_OF_CONDUCT.md)
